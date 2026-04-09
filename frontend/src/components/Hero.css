@@ -1,0 +1,74 @@
+.hero-container {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Dark overlay */
+.hero-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 100%);
+  z-index: 1;
+}
+
+.hero-navbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+}
+
+.logo svg {
+  width: 50px;
+  height: auto;
+}
+
+.nav-link {
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-left: 20px;
+}
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 20%;
+  padding: 0 5%;
+  max-width: 800px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-light);
+  line-height: 1.2;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-search {
+  background-color: transparent;
+  border: 2px solid var(--primary-color);
+  background-color: var(--primary-color);
+}
+.btn-search:hover {
+  background-color: var(--primary-color-hover);
+}

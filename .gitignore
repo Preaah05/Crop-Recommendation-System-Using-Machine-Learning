@@ -1,0 +1,14 @@
+# General
+node_modules/
+.env
+
+# MacOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Backend/Frontend specific
+dist/
+build/
